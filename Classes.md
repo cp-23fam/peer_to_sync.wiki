@@ -1,4 +1,3 @@
-# Classes
 Les classes métiers utilisés sont similaires à celles crées pour le projet PO. Les utilisateurs ne gardent que les infos nécéssaires. Les salles doivent pour correctement diriger l'utilisateur avoir un *type* et une *redirectionId*
 
 La *redirectionId* est la destination vers laquelle rediriger l'utilisateur une fois que le créateur lance
