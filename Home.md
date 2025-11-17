@@ -1,5 +1,5 @@
 # Peer to sync
-Wiki du projet!
+Tout ce qui concerne le projet en détails est disponible ici!
 
-[Sprint](#)
-[Documentation](#)
+- [Wiki](https://github.com/cp-23fam/peer_to_sync/wiki/Sprint)
+- [Sprint](https://github.com/cp-23fam/peer_to_sync/wiki/Sprint)
