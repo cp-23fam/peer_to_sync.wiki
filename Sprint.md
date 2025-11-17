@@ -1,4 +1,3 @@
-# Sprint
 Cette page est dédié aux Sprint organisés pour le projet.
 Les différents Sprints, la DoD sont présents.
 
