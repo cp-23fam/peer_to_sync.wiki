@@ -75,7 +75,6 @@ Le _FloatingActionButton_ utilise les paramètre du _Scaffold_ afin de s'affiche
         ),
       ),
 ```
-[Ici](url)
 # User
 Ici, vous trouverez toutes les pages concernant les Users. 
 ## UserSettingsScreen
