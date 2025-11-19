@@ -1,6 +1,15 @@
-Les repos du projet fonctionnent de la manière suivante : 
-- Création d'une classe avec les fonctions nécessaires
-- Utilisation de *dio* pour l'envoi / réception des données
-- Utilisation de *riverpod* pour rendre les données dynamiques
+# Organisation 
+Les repository du projet fonctionnent avec l'API dédiée, pour cela ils ont tous une structure similaire :
+- Une propriété `_mainRoute` qui redirige vers l'endpoint API qui sera le plus utilisé dans ce repository
+- Un `@override toString()` pour retourner le nom du repository a des fins de debug
+- Les fonctions nécéssaires pour le repository
 
-Des messages en console sont souvent print pour garder une trace des événements et faciliter le debug
+## Quelques précisions
+La grande majoritée des fonctions du repository font un `debugPrint` pour permettre de suivre le déroulement des actions depuis la console.
+
+Dio est utilisé pour les requêtes vers l'API, cela permet de réduire grandement la quantité de code à écrire.
+
+## Code d'exemple
+<p align='center'>
+<img height="800" alt="repository code" src="https://github.com/user-attachments/assets/e8d5ee7f-3042-40e1-b511-f364edb2f6da" />
+</p>
