@@ -9,7 +9,7 @@ Nos choix pour la DoD sont les suivants :
 - **Carte 19** : Il n'y a pas besoin de plus de découpage
 - **Carte 23** : Une documentation appropriée a été produite
 
-En plus des cartes, un **coverage de 65%** minimum est requis.
+En plus des cartes, un **coverage de 65%** et 0 erreurs dans le code sont requis.
 
 ## Sprints
 ### Première itération
