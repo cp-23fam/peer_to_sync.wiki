@@ -11,5 +11,5 @@ Dio est utilisé pour les requêtes vers l'API, cela permet de réduire grandeme
 
 ## Code d'exemple
 <p align='center'>
-<img height="800" alt="repository code" src="https://github.com/user-attachments/assets/e8d5ee7f-3042-40e1-b511-f364edb2f6da" />
+<img height="800" alt="room_repository code" src="https://github.com/user-attachments/assets/d7084a0a-f477-4512-b534-cfe930164bdc" />
 </p>
