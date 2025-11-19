@@ -6,5 +6,6 @@
 ## Frontend
 - [Frontend](https://github.com/cp-23fam/peer_to_sync/wiki/Frontend)
 ## Backend
-- [API](https://github.com/cp-23fam/peer_to_sync/wiki/API)
 - [Backend](https://github.com/cp-23fam/peer_to_sync/wiki/Backend)
+- [API](https://github.com/cp-23fam/peer_to_sync/wiki/API)
+- [Repository](https://github.com/cp-23fam/peer_to_sync/wiki/Repository)
