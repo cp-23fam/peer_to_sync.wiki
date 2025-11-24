@@ -5,7 +5,12 @@ Les repository du projet fonctionnent avec l'API dédiée, pour cela ils ont tou
 - Les fonctions nécéssaires pour le repository
 
 ## Quelques précisions
-La grande majoritée des fonctions du repository font un `debugPrint` pour permettre de suivre le déroulement des actions depuis la console. Des types d'exceptions personnalisés ont étés crées pour permettre d'afficher le bon résultat en cas d'érreur au niveau de l'API. Le but est de gérer correctement les différents status de retour. Pour les requêtes vers l'API Dio est utilisé, cela permet de réduire grandement la quantité de code à écrire.
+La grande majorité des fonctions du repository font un `debugPrint` pour permettre de suivre le déroulement des actions depuis la console. Des types d'exceptions personnalisés ont étés crées pour permettre d'afficher le bon résultat en cas d'érreur au niveau de l'API. Le but est de gérer correctement les différents status de retour. Pour les requêtes vers l'API Dio est utilisé, cela permet de réduire grandement la quantité de code à écrire.
+
+Les requêtes vers les différentes routes sont aussi structurés d'une manière simillaire :
+1. La requête en elle même
+2. Vérification des status et messages connus
+3. Si aucun status n'est connu, un `throw UnimplementedError` est envoyé
 
 ### Exceptions
 - **EmailException** : L'email fourni n'est pas connu.
