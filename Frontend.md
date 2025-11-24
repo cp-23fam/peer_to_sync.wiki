@@ -3,6 +3,10 @@ Le design du projet vient d'un Figma que vous pourrez retrouver en cliquant [ici
 # Thème
 Voici la palette de couleurs choisie pour l'application, vous pouvez également la retrouver [ici](https://coolors.co/303030-2a2a2a-242424-222222-1a1a1a). Elle est défini comme un thème sombre et également comme thème de base pour l'application.
 [Ici](https://fonts.google.com/specimen/Kanit) se trouve le lien vers la font que j'ai utilisé dans tout le projet.
+<p align='center'>
+<img height="320" alt="Capture d’écran 2025-11-19 153913" src="https://github.com/user-attachments/assets/4ae5dd88-6e6f-4b55-9cc4-2d252a80666d" />
+</p>
+
 # Room
 Ici, vous trouverez toutes les pages concernant les Rooms.
 ## RoomListScreen
@@ -46,10 +50,12 @@ Elles sont réutilisée plus tard dans la code, sur le bouton de la flèche afin
                        ),
                      ),
                    ),
-
 ```
+https://github.com/user-attachments/assets/031ac034-bfff-479b-9ca9-7dcbeb39fbf5
 ## RoomDetailScreen
+Cette page montre les Users connecté à la Room. Le Host à une page différente des autres Users. Il peut virer des Users ou même lancer la Room quant il le veut.
 ## RoomCreationScreen
+Cette page est un formulaire pour créer une nouvelle Room et en devenir le Host. 
 # Navigation
 Ici, vous trouverez toutes les pages concernant la Navigation. Vous trouverez [ici](https://github.com/Rapid-Technology/custom_bottom_nav_flutter) le lien du projet qui ma servi d'exemple pour cette page de navigation.
 ## NavBarSceen
@@ -75,10 +81,44 @@ Le _FloatingActionButton_ utilise les paramètre du _Scaffold_ afin de s'affiche
         ),
       ),
 ```
+https://github.com/user-attachments/assets/034605e2-ba34-4cf3-8168-dccfb993bb6e.mp3)](https://github.com/user-attachments/assets/034605e2-ba34-4cf3-8168-dccfb993bb6e
 # User
 Ici, vous trouverez toutes les pages concernant les Users. 
 ## UserSettingsScreen
 Cette page est une page de gestion du User une fois qu'il est connecté. Un formulaire avec les champs suivant y est présent et permet à l'utilisateur de modifier les paramètres de son compte.
-* Nom d'utilisateru
+* Nom d'utilisateur
 * Adresse mail
 * Mot de passe
+## UserCreationScreen
+Cette page est un formulaire pour créer un nouvel User et y être directement connecté. 
+## UserLoginScreen
+Cette page est un formulaire pour ce connecter à un User grâce à :
+* un nom d'utilisateur ou une adresse mail
+* un mot de passe
+# Nouvel UI
+Après plusieurs test visuels, le Figma à été amélioré avec un deuxième état. Voici toutes les choses qui on changées sur l'application :
+* L'ajout d'une TopBar avec le titre de la page
+* La NavBar à été remplacer par une barre d'action
+* La Police à été modifier pour une Police plus classique
+* Le déplacement des pages se fait uniquement avec GoRouter
+* L'icon du User connecté est afficher en haut à droite de la page RoomsList et permet d'aller sur la page UserSettings
+* La traduction de toute l'application uniquement en français
+* Les bords de tout les Containers et Bouttons ne sont plus rond
+* Un thème clair
+## TopBar et  icon User
+La TopBar affiche le titre de la page et dans la page RoomsList, l'icon du User connecté est afficher à droite de la barre et permet d'aller sur la page UserSettings
+<p align='center'>
+<img width="493" height="157" alt="Capture d’écran 2025-11-24 161424" src="https://github.com/user-attachments/assets/326eb4ea-0aaa-4ba2-8c99-d0613c4f5870"/>
+</p>
+
+## Containers et Bouttons arrondis
+Tout les Containers et Bouttons on été arrondis et rapetisser afin de faire un effet plus classique et moins gamique. Les RoomCard on également été modifier avec la suppression du mode de dépliage de ceux-ci et l'affichage constant des information sur la Room qu'ils contiennent. La Police à également été modifier pour une Police plus classique afin de faire moins gamique. La traduction de toute l'application à été faite en uniquement en français.
+<p align='center'>
+<img width="494" height="228" alt="Capture d’écran 2025-11-24 162028" src="https://github.com/user-attachments/assets/11636106-cd35-48a0-acd0-59425f781fec" />
+</p>
+
+## Barre d'action
+La NavBar à été remplacer par une barre d'action et le déplacement des pages se fait maintenant uniquement avec GoRouter et plus avec une page de NavBar. Les boutons des choix que l'utilisateur aura à faire sur les différentes page de l'application apparaitront dans cette BottomBar. La tailles des boutons de choix à été ajuster et la police de ceux-ci à également été changé.
+<p align='center'>
+<img width="498" height="173" alt="Capture d’écran 2025-11-24 162710" src="https://github.com/user-attachments/assets/e30a4ed2-91c5-4077-bfa6-3197abdcdf6d" />
+</p>
