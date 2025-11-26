@@ -18,6 +18,9 @@ Les requêtes vers les différentes routes sont aussi structurés d'une manière
 - **LoggedOutException** : L'action demande d'être connecté et l'utilisateur ne l'est pas.
 
 ## Code d'exemple
-<p align='center'>
-<img height="800" alt="room_repository code" src="https://github.com/user-attachments/assets/d7084a0a-f477-4512-b534-cfe930164bdc" />
+<p align=center>
+    <img height=800 alt="room_repository code" src="https://github.com/user-attachments/assets/d7084a0a-f477-4512-b534-cfe930164bdc" />
 </p>
+
+## API
+Chaque repository a comme but d'être le plus complet possible, pour cela chaque route disponible dans l'API est aussi accessible depuis le repository.
