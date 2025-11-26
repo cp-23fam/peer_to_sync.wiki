@@ -7,10 +7,14 @@ classDiagram
     Room -- User
     Room -- RoomStatus
     Room -- RoomType
+    Room -- RoomVisibility
 
     class User {
         UserId user
         String username
+        String email
+        List~UserId~ friends
+        List~UserId~ pending
         String? imageUrl
 
         Map toMap()
@@ -25,6 +29,8 @@ classDiagram
         RoomStatus status
         int maxPlayers
         RoomType type
+        RoomVisibility visibility
+        String? password
         String? redirectionId
 
         Map toMap()
@@ -33,7 +39,6 @@ classDiagram
 
     class RoomStatus {
         <<enum>>
-        creating
         waiting
         playing
     }
@@ -42,5 +47,12 @@ classDiagram
         <<enum>>
         game
         collab
+    }
+
+    class RoomVisibility{
+        <<enum>>
+        public
+        friends
+        private
     }
 ```
