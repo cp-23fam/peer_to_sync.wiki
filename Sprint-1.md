@@ -1,15 +1,20 @@
 # Sommaire
 * [Figma](#figma)
+* [Thème](#theme)
+* [Room](#room)
+* [Navigation](#navigation)
+* [User](#user)
+* [Nouvel UI](#nouvelUi)
 # <a name="figma"></a> Figma
 Le design du projet vient d'un Figma que vous pourrez retrouver en cliquant [ici](https://www.figma.com/design/WamS7WH3CCBLeYiXIYLM4W/Peer-to-Sync?node-id=0-1&t=l77K94N9Ot2k3NOb-1). La palette de couleur a été réalisée durant la création du Figma et la navigation du Figma est également fonctionnelle.
-# Thème
+# <a name="theme"></a> Thème
 Voici la palette de couleurs choisie pour l'application, vous pouvez également la retrouver [ici](https://coolors.co/303030-2a2a2a-242424-222222-1a1a1a). Elle est défini comme un thème sombre et également comme thème de base pour l'application.
 [Ici](https://fonts.google.com/specimen/Kanit) se trouve le lien vers la font que j'ai utilisé dans tout le projet.
 <p align='center'>
 <img height="320" alt="Capture d’écran 2025-11-19 153913" src="https://github.com/user-attachments/assets/4ae5dd88-6e6f-4b55-9cc4-2d252a80666d" />
 </p>
 
-# Room
+# <a name="room"></a> Room
 Ici, vous trouverez toutes les pages concernant les Rooms.
 ## RoomListScreen
 Cette page représente la page d'accueil de l'application, elle contient une barre de recherche afin de pouvoir retrouver les Rooms en les recherchant par leur nom.
@@ -58,7 +63,7 @@ https://github.com/user-attachments/assets/031ac034-bfff-479b-9ca9-7dcbeb39fbf5
 Cette page montre les Users connecté à la Room. Le Host à une page différente des autres Users. Il peut virer des Users ou même lancer la Room quant il le veut.
 ## RoomCreationScreen
 Cette page est un formulaire pour créer une nouvelle Room et en devenir le Host. 
-# Navigation
+# <a name="navigation"></a> Navigation
 Ici, vous trouverez toutes les pages concernant la Navigation. Vous trouverez [ici](https://github.com/Rapid-Technology/custom_bottom_nav_flutter) le lien du projet qui ma servi d'exemple pour cette page de navigation.
 ## NavBarSceen
 Cette page est la page permettant d'afficher la barre de navigation et les pages en fonctions de du choix fait sur la barre de navigation.
@@ -84,7 +89,7 @@ Le _FloatingActionButton_ utilise les paramètre du _Scaffold_ afin de s'affiche
       ),
 ```
 https://github.com/user-attachments/assets/034605e2-ba34-4cf3-8168-dccfb993bb6e.mp3)](https://github.com/user-attachments/assets/034605e2-ba34-4cf3-8168-dccfb993bb6e
-# User
+# <a name="user"></a> User
 Ici, vous trouverez toutes les pages concernant les Users. 
 ## UserSettingsScreen
 Cette page est une page de gestion du User une fois qu'il est connecté. Un formulaire avec les champs suivant y est présent et permet à l'utilisateur de modifier les paramètres de son compte.
@@ -97,7 +102,7 @@ Cette page est un formulaire pour créer un nouvel User et y être directement c
 Cette page est un formulaire pour ce connecter à un User grâce à :
 * un nom d'utilisateur ou une adresse mail
 * un mot de passe
-# Nouvel UI
+# <a name="nouvelUi"></a> Nouvel UI
 Après plusieurs test visuels, le Figma à été amélioré avec un deuxième état. Voici toutes les choses qui on changées sur l'application :
 * L'ajout d'une TopBar avec le titre de la page et elle reste en haut de la page
 * La NavBar à été remplacer par une barre d'action
