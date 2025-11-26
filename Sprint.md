@@ -32,4 +32,39 @@ Pour le travail du Sprint les récits utilisateurs sont :
 - [ ] Le créateur peut supprimer un utilisateur d'une salle
 - [ ] Le créateur peut supprimer une salle
 
-La première itération n'a pas réussi à aboutir à temps, nous nous sommes donc donné 2 jours de plus pour finir correctement le tout.
+> La première itération n'a pas réussi à aboutir à temps, nous nous sommes donc donné 2 jours de plus pour finir correctement le tout.
+
+> Date de début : 17.11.2025  
+> Date de fin : 26.11.2025 (21.11.2025)
+
+## Deuxième itération
+La deuxième itération rajoute des éléments de qualité de vie pour l'application. Le temps restant pour celui ci est prévu pour avancer de prévision du prochain qui sera le plus gros.
+
+Le travail à réaliser est le suivant :
+### Paramètres
+- [ ] Changer son nom d'affichage
+- [ ] Changer son adresse mail
+- [ ] Changer son mot de passe
+- [ ] Changer sa photo de profil
+- [ ] Importer une photo de profil depuis la galerie
+- [ ] Prendre une photo depuis l'appareil
+- [ ] Afficher sa photo dans toutes les pages ou l'utilisateur apparait
+- [ ] Changer le thème (jour / nuit)
+- [ ] Thème selon les paramètres système
+
+### Amis
+- [ ] Visualiser ses amis
+- [ ] Ajouter des amis par mail
+- [ ] Supprimer des amis
+- [ ] Voir ses demandes en cours
+- [ ] Accepter / refuser les demandes
+- [ ] Créer une salle réservée aux amis
+- [ ] Visualiser les salles réservés aux amis
+- [ ] Créer une salle privée
+- [ ] Rejoindre une salle privée
+
+### Suite
+La partie backend est moins lourde pour ce sprint. Une fois le tout fini, de l'avance sur les différents messages et comment les intégrer sera faite.
+
+> Date de début : 26.11.2025  
+> Date de fin : 5.12.2025
