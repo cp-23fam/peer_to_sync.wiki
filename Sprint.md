@@ -31,3 +31,5 @@ Pour le travail du Sprint les récits utilisateurs sont :
 - [ ] Afficher le créateur d'une salle
 - [ ] Le créateur peut supprimer un utilisateur d'une salle
 - [ ] Le créateur peut supprimer une salle
+
+La première itération n'a pas réussi à aboutir à temps, nous nous sommes donc donné 2 jours de plus pour finir correctement le tout.
