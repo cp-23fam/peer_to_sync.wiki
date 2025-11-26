@@ -106,7 +106,7 @@ Cette page est un formulaire pour ce connecter à un User grâce à :
 Après plusieurs test visuels, le Figma à été amélioré avec un deuxième état. Voici toutes les choses qui on changées sur l'application :
 * L'ajout d'une TopBar avec le titre de la page et elle reste en haut de la page
 * La NavBar à été remplacer par une barre d'action
-* La Police à été modifier pour une Police plus classique
+* La Police à été modifier pour une Police plus classique : lato
 * Le déplacement des pages se fait uniquement avec GoRouter
 * L'icon du User connecté est afficher en haut à droite de la page RoomsList et permet d'aller sur la page UserSettings
 * La traduction de toute l'application uniquement en français
