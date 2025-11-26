@@ -4,7 +4,7 @@
 - [Classes](https://github.com/cp-23fam/peer_to_sync/wiki/Classes)
 - [Sprint](https://github.com/cp-23fam/peer_to_sync/wiki/Sprint)
 ## Frontend
-- [Frontend]("https://github.com/cp-23fam/peer_to_sync/wiki/Sprint 1")
+- [Frontend](https://github.com/cp-23fam/peer_to_sync/wiki/"Sprint 1")
 ## Backend
 - [Backend](https://github.com/cp-23fam/peer_to_sync/wiki/Backend)
 - [API](https://github.com/cp-23fam/peer_to_sync/wiki/API)
