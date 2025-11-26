@@ -97,14 +97,17 @@ Cette page est un formulaire pour ce connecter à un User grâce à :
 * un mot de passe
 # Nouvel UI
 Après plusieurs test visuels, le Figma à été amélioré avec un deuxième état. Voici toutes les choses qui on changées sur l'application :
-* L'ajout d'une TopBar avec le titre de la page
+* L'ajout d'une TopBar avec le titre de la page et elle reste en haut de la page
 * La NavBar à été remplacer par une barre d'action
 * La Police à été modifier pour une Police plus classique
 * Le déplacement des pages se fait uniquement avec GoRouter
 * L'icon du User connecté est afficher en haut à droite de la page RoomsList et permet d'aller sur la page UserSettings
 * La traduction de toute l'application uniquement en français
 * Les bords de tout les Containers et Bouttons ne sont plus rond
-* Un thème clair
+* La recherche des Rooms
+* Message d'erreur en cas de non connexion
+* Ajout d'un code couleur pour le status de la Room
+* Modification du DropDow du formulaire de création d'une Room
 ## TopBar et  icon User
 La TopBar affiche le titre de la page et dans la page RoomsList, l'icon du User connecté est afficher à droite de la barre et permet d'aller sur la page UserSettings
 <p align='center'>
@@ -122,3 +125,122 @@ La NavBar à été remplacer par une barre d'action et le déplacement des pages
 <p align='center'>
 <img width="498" height="173" alt="Capture d’écran 2025-11-24 162710" src="https://github.com/user-attachments/assets/e30a4ed2-91c5-4077-bfa6-3197abdcdf6d" />
 </p>
+
+## Message d'erreur en cas de non connexion
+Si vous souhaitez rejoindre une room ou en créer une mais que vous n'êtes pas connecter, cette PopUp apparait pour expliquer la situation et pour rediriger facilement l'utilisateur. Voici comment elle à été implémentée.
+```
+Future<dynamic> loggedOutDialog(BuildContext context) {
+  return showDialog(
+    context: context,
+    builder: (context) {
+      return AlertDialog(
+        backgroundColor: AppColors.secondColor,
+        title: StyledText('Vous n\'êtes pas connecté'.hardcoded, 30.0),
+        content: Text(
+          'Veuillez d\'abord vous connecter avant de pouvoir utiliser cette fonctionnalitée.'
+              .hardcoded,
+        ),
+        actions: [
+          ChooseButton(
+            onPressed: () => context.goNamed(RouteNames.user.name),
+            text: 'Connexion',
+            color: AppColors.greenColor,
+          ),
+          ChooseButton(
+            color: AppColors.firstColor,
+            onPressed: () => Navigator.of(context).pop(),
+            text: 'OK',
+          ),
+        ],
+      );
+    },
+  );
+}
+```
+<p align='center'>
+<img width="437" height="229" alt="Capture d’écran 2025-11-26 115554" src="https://github.com/user-attachments/assets/740dbd21-cf16-4b7d-9df9-7e069b446a6c" />
+</p>
+
+## Code couleur pour le status de la Room
+Le status de la Room peut maintenant changer de couleur en fonction de son état. Cela rend la lecture plus facile pour l'utilisateur et les informe immédiatement de la possibilité ou non de pouvoir rejoindre la room.
+<p align='center'>
+<img width="160" height="105" alt="Capture d’écran 2025-11-26 130153" src="https://github.com/user-attachments/assets/722b446a-3cc1-4a42-8f69-c5521518139a" />
+<img width="163" height="107" alt="Capture d’écran 2025-11-26 120026" src="https://github.com/user-attachments/assets/5f8a03b0-2ba7-41d8-a10a-3672b2dc5a97" />
+<img width="161" height="109" alt="Capture d’écran 2025-11-26 130112" src="https://github.com/user-attachments/assets/08ce426c-1ba5-4646-b6d1-68a527f3e759" />
+</p>
+
+## Formulaire de création d'une Room
+Le champ pour le choix du type de la room à été modifier pour être plus clair et plus beau que l'ancien DropDown
+```
+class _RoomTypeListState extends State<RoomTypeList> {
+  late List<RoomType> availableTypes;
+  late RoomType selectedType;
+  @override
+  void initState() {
+    availableTypes = RoomType.values.map((e) => e).toList();
+    selectedType = availableTypes.first;
+    super.initState();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Padding(
+      padding: const EdgeInsets.all(Sizes.p8),
+      child: Container(
+        height: 180,
+        padding: const EdgeInsets.all(Sizes.p16),
+        color: AppColors.thirdColor.withValues(alpha: 0.5),
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            StyledText('Type de la room :'.hardcoded, 16.0),
+            gapH8,
+            Row(
+              mainAxisAlignment: MainAxisAlignment.center,
+              children: availableTypes.map((type) {
+                return Container(
+                  height: 80,
+                  width: 80,
+                  margin: const EdgeInsets.all(Sizes.p4),
+                  padding: const EdgeInsets.all(Sizes.p4),
+                  color: type == selectedType
+                      ? AppColors.goldColor
+                      : Colors.transparent,
+                  child: GestureDetector(
+                    onTap: () {
+                      setState(() {
+                        widget.atSelection(type);
+                        selectedType = type;
+                      });
+                    },
+                    child: Container(
+                      color: AppColors.firstColor,
+                      child: type == RoomType.game
+                          ? const Icon(Icons.games_outlined, size: 50.0)
+                          : type == RoomType.collab
+                          ? const Icon(Icons.handshake, size: 50.0)
+                          : const Icon(Icons.question_mark, size: 50.0),
+                    ),
+                  ),
+                );
+              }).toList(),
+            ),
+            gapH8,
+            StyledText(selectedType.name, 12.0, upper: true),
+          ],
+        ),
+      ),
+    );
+  }
+}
+```
+Et voic les changement que cela à apporter dans la page de la création d'une room.
+```
+RoomTypeList((newValue) {
+  for (RoomType type in RoomType.values) {
+    if (type == newValue) selectedType = type;
+  }
+}),
+```
+https://github.com/user-attachments/assets/7b7766ca-d00d-4938-924f-9261d5a2f17b
+
