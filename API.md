@@ -1,3 +1,15 @@
+Pour gérer les requêtes de l'utilisateur, l'API à été crée en *Javascript* avec l'aide de dépendances externes, les plus importantes étants :
+- Express : Permet de définir simplement les différentes routes de l'application
+- Body-parser : Vérifie simplement et valide les données reçues
+- Mongoose : Communique avec la base de donnée
+- Swagger-autogen : Crée automatiquement le fichier pour afficher la documentation *Swagger*
+
+# Swagger
+Swagger est un outil de documentation prévu spécialement pour les APIs. Il permet aussi de tester directement les routes mises en place, ce qui est un gain de temps lors du développement.
+
+Pour accéder au swagger de l'API, la route `/doc` est disponible.
+
+> Toutes les images pour représenter l'API sont des captures d'écran de la page de swagger générée
 # Routes
 Les routes disponibles sur l'API sont divisée en plusieurs parties. Le tout est divisé selon le domaine auquel la partie est la plus appropriée.
 
