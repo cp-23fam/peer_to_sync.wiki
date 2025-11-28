@@ -1,3 +1,8 @@
+# Impact sur le projet
+Pour le projet, les parties suivantes ont été crée du côté backend :
+## [API](https://github.com/cp-23fam/peer_to_sync/wiki/API)
+l'*API* est ce qui va gérer les données envoyés par l'utilisateur par l'intermédiaire de routes. Selon la requête réalisé le stockage sera mis a jour.
+> Le stockage des données est géré par MongoDB
 # Dépendances
 - [API](https://github.com/cp-23fam/peer_to_sync_api) : Récepteur des données et stockage dans la BDD (MongoDB)
 - [dio](https://pub.dev/packages/dio) : Requêtes http pour communiquer avec l'API
