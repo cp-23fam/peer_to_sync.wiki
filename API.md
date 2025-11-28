@@ -15,6 +15,6 @@ L'authentification pour l'API est stockée du coté client en utilisant des toke
     <img width=1000 alt="Listes des routes de l'API" src="https://github.com/user-attachments/assets/3a80f34b-5a5e-4b9c-844c-d66472a1f4cc" />
 </p>
 
-Si un test veut être fait en étant authentifié, sur le bouton *Authorize* il faut entrer le schéma suivant : `Bearer <token>`
+Si un test veut être fait en étant authentifié, sur le bouton *Authorize* il faut entrer le `token`
 ## Host
 Un middleware supplémentaire qui permet simplement de savoir si la requête vient du créateur de la salle est ajouté, pour empêcher par exemple tous les utilisateurs de supprimer ou enlever des utilisateurs d'une salle.
