@@ -8,6 +8,8 @@ classDiagram
     Room -- RoomStatus
     Room -- RoomType
     Room -- RoomVisibility
+    Room -- SyncedRoom
+    SyncedRoom -- User
 
     class User {
         UserId user
@@ -31,10 +33,22 @@ classDiagram
         RoomType type
         RoomVisibility visibility
         String? password
-        String? redirectionId
+        SyncedRoomId? syncedRoomId
 
         Map toMap()
         Room fromMap(Map map)
+    }
+
+    class SyncedRoom~T, U~ {
+        SyncedRoomId id
+        bool started
+        List~UserId~ users
+        List~T~ objects
+        U status
+        List~UserId~ userNotifyList
+
+        Map toMap()
+        SyncedRoom fromMap(Map map)
     }
 
     class RoomStatus {
