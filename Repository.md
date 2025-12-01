@@ -9,7 +9,7 @@ Cela d'écrire moins et, aussi, si un changement doit être fait au niveau de la
 4. Si un status de retour n'est pas géré dans le code, une `UnimplementedError()` est lancée.
 
 # Authentification
-Certaines requêtes demandent à l'utilisateur d'être connecté pour pouvoir les exécuter. Les informations de l'utilisateur sont stockés dans un **token** qui est sauvegardé en utilisant la dépendance *FlutterSecureStorage*.
+Certaines requêtes demandent à l'utilisateur d'être connecté pour pouvoir les exécuter. Les informations de l'utilisateur sont stockés en **local** dans un **token** qui est sauvegardé en utilisant la dépendance *FlutterSecureStorage*.
 
 L'utilisateur n'est pas connecté si :
 1. Son *token* est vide
@@ -42,5 +42,22 @@ La fonction `quitRoom(...)` peut faire appel à la méthode `deleteRoom(...)` si
 
 # user_repository
 
+Désigne les actions possible pour l'utilisateur envers lui même ou les autres
+
+## Lecture
+- `fetchCurrentUser()` : Retourne les informations de l'utilisateur actuel de l'application.  
+Si l'utilisateur n'est pas connecté, `null` (une valeur vide) est retourné.
+- `fetchUser(UserId)` : Retourne les informations de l'utilisateur donnée, selon son id.
+
+## Écriture
+- `logIn(email, password)` : Envoie une demande de connexion au serveur  
+Retourne une **EmailException()** si la réponse est invalide avec un message "Unknown email"  
+Retourne une **PasswordException()** si la réponse est invalide avec un message "Wrong password"
+- `logOut()` : Supprime le *token* du stockage local
+- `signUp(...)` : Demande de créer un nouvel utilisateur avec les informations données
+- `addFriend(email)`* : Envoi une demande d'ami à l'utilisateur donnée (par mail)
+- `removeFriend(UserId)`* : Supprime un ami de l'utilisateur actuel
+- `acceptUser(UserId)`* : Accepte la demande d'ami de l'utilisateur donné
+- `rejectUser(UserId)`* : Refuse la demande d'ami de l'utilisateur donné
 
 \* : Lance une **LoggedOutException()** si l'utilisateur n'est pas connecté.
