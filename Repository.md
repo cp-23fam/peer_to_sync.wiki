@@ -1,26 +1,46 @@
-# Organisation 
-Les repository du projet fonctionnent avec l'API dédiée, pour cela ils ont tous une structure similaire :
-- Une propriété `_mainRoute` qui redirige vers l'endpoint API qui sera le plus utilisé dans ce repository
-- Un `@override toString()` pour retourner le nom du repository a des fins de debug
-- Les fonctions nécéssaires pour le repository
+Les fichiers de repositories se trouvent au chemin d'accès suivant : `lib/src/features/<feature>/data`. Chacun étant spécifique à la *feature* qu'il complète.
 
-## Quelques précisions
-La grande majorité des fonctions du repository font un `debugPrint` pour permettre de suivre le déroulement des actions depuis la console. Des types d'exceptions personnalisés ont étés crées pour permettre d'afficher le bon résultat en cas d'érreur au niveau de l'API. Le but est de gérer correctement les différents status de retour. Pour les requêtes vers l'API Dio est utilisé, cela permet de réduire grandement la quantité de code à écrire.
+# Modèles récurents
+Dans chaque *repository*, certains points sont similaire pour aider au développement de l'application
+1. La création de la classe peut dépendre de 2 paramètres pour intégrer facilement les tests unitaires (dio + secureStorage)
+2. une variable `_mainRoute` définit la route vers l'API qui sera principalement utilisé par le repository.  
+Cela d'écrire moins et, aussi, si un changement doit être fait au niveau de la route, il est fait à un seul endroit puis appliqué partout.
+3. Toutes les fonctions écrivent dans la console les actions réalisés avec leur résultat
+4. Si un status de retour n'est pas géré dans le code, une `UnimplementedError()` est lancée.
 
-Les requêtes vers les différentes routes sont aussi structurés d'une manière simillaire :
-1. La requête en elle même
-2. Vérification des status et messages connus
-3. Si aucun status n'est connu, un `throw UnimplementedError` est envoyé
+# Authentification
+Certaines requêtes demandent à l'utilisateur d'être connecté pour pouvoir les exécuter. Les informations de l'utilisateur sont stockés dans un **token** qui est sauvegardé en utilisant la dépendance *FlutterSecureStorage*.
 
-### Exceptions
-- **EmailException** : L'email fourni n'est pas connu.
-- **PasswordException** : Le mot de passe fourni n'est pas correct.
-- **LoggedOutException** : L'action demande d'être connecté et l'utilisateur ne l'est pas.
+L'utilisateur n'est pas connecté si :
+1. Son *token* est vide
+2. Le serveur ne connait pas le *token* fourni par l'utilisateur
 
-## Code d'exemple
-<p align=center>
-    <img height=800 alt="room_repository code" src="https://github.com/user-attachments/assets/d7084a0a-f477-4512-b534-cfe930164bdc" />
-</p>
+# room_repository
+Ce fichier va faire la communication entre l'API et l'application pour gérer les actions de l'utilisateur concernant les salles.
+Les requêtes vers l'API sont désignés comme Future, car la réponse n'est pas instantanée. Le *provider* nécessaire pour ses requêtes sera un *FutureProvider*.
 
-## API
-Chaque repository a comme but d'être le plus complet possible, pour cela chaque route disponible dans l'API est aussi accessible depuis le repository.
+## Lecture
+Les méthodes qui permette de récupérer des informations sont les suivantes :
+- `fetchRoomList()` : récupère la liste entière des salles disponibles
+- `fetchRoom(RoomId)` : Récupère les informations d'une salle spécifique (selon *RoomId*)
+
+## Écriture
+Les méthodes suivantes vont créer un changement dans les données disponibles :
+- `createRoom(...)`* : Crée une nouvelle salle selon les informations données.  
+Le mot de passe peut ne pas être référencé, ce qui donne un accès publique à la nouvelle salle.
+- `joinRoom(RoomId, {password})`* : Fait une demande pour rejoindre la salle donnée.  
+Si la salle est remplie, une **NoSpaceLeftException()** est lancée
+- `quitRoom(RoomId)`* : Quitte la salle demandée
+- `kickUser(RoomId, UserId)`* : Demande de forcer un utilisateur à quitter la salle.
+- `deleteRoom(RoomId)`* : Fait la demande de suppression d'une salle
+
+La fonction `quitRoom(...)` peut faire appel à la méthode `deleteRoom(...)` si une des deux conditions est vraie :
+- La salle ne contient plus de joueurs
+- L'utilisateur qui quitte la salle est le créateur de celle-ci.
+
+\* : Lance une **LoggedOutException()** si l'utilisateur n'est pas connecté.
+
+# user_repository
+
+
+\* : Lance une **LoggedOutException()** si l'utilisateur n'est pas connecté.
