@@ -20,17 +20,17 @@ Notre première itération se concentre sur les points suivants :
 - Gestion des salles
 
 Pour le travail du Sprint les récits utilisateurs sont : 
-- [ ] Afficher la liste des salles présentes
-- [ ] Créer un utilisateur (compte)
-- [ ] Se connecter
-- [ ] Se déconnecter
-- [ ] Créer une salle si l'utilisateur est connecté
-- [ ] Rejoindre une salle si l'utilisateur est connecté
-- [ ] Quitter une salle
-- [ ] Lister les utilisateurs d'une salle
-- [ ] Afficher le créateur d'une salle
-- [ ] Le créateur peut supprimer un utilisateur d'une salle
-- [ ] Le créateur peut supprimer une salle
+- [X] Afficher la liste des salles présentes
+- [X] Créer un utilisateur (compte)
+- [X] Se connecter
+- [X] Se déconnecter
+- [X] Créer une salle si l'utilisateur est connecté
+- [X] Rejoindre une salle si l'utilisateur est connecté
+- [X] Quitter une salle
+- [X] Lister les utilisateurs d'une salle
+- [X] Afficher le créateur d'une salle
+- [X] Le créateur peut supprimer un utilisateur d'une salle
+- [X] Le créateur peut supprimer une salle
 
 > La première itération n'a pas réussi à aboutir à temps, nous nous sommes donc donné 2 jours de plus pour finir correctement le tout.
 
