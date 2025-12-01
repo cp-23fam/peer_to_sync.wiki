@@ -38,10 +38,6 @@ Les routes en vertes (*POST*) désignent une action qui va faire un changement d
 - `/{id}/quit` : Permet de quitter la salle donnée  
 - `/{id}/kick/{uid}` : Le créateur de la salle peut enlever des joueurs en précisant leur identifiant (*uid*)
 
-La route `quit` peut faire appel a la route de suppression si une des deux conditions est vraie :
-- La salle ne contient plus de joueurs
-- Le créateur de la salle a quitté
-
 ### PUT
 La méthode *PUT* permet de mettre à jour une salle en changeant totalement les données.
 
