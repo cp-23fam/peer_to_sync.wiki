@@ -87,8 +87,6 @@ mail, cela simplifie le travail à faire côté client.
     <img width=1000 alt="image" src="https://github.com/user-attachments/assets/9be03d19-442a-4c78-87b1-37536fb8874a" />
 </p>
 
-Les routes suivantes de l'API servent à la mise en place des [messages](https://github.com/cp-23fam/peer_to_sync/wiki/Messages).
-
 > Pour différencier les salles d'attentes et les salles en jeu synchronisés, le terme "synchro" sera utilisé
 
 ### GET
