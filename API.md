@@ -21,6 +21,9 @@ Pour les requêtes API, des vérifications supplémentaires sont nécessaires po
 > Toutes les routes sur swagger avec un cadenas à droite, demandent d'être authentifié pour les utiliser
 
 ## Rooms
+<p align=center>
+    <img width=1000 alt="image" src="https://github.com/user-attachments/assets/2a19b9a1-8c8c-46f4-835b-ee6c0eab96ce" />
+</p>
 
 ### GET
 Les différentes routes en bleu nommées *GET* permettent de récupérer une information.
@@ -44,6 +47,10 @@ La méthode *PUT* permet de mettre à jour une salle en changeant totalement les
 - `/{id}` : Supprime la salle donnée.
 
 ## Users
+
+<p align=center>
+    <img width=1000 alt="image" src="https://github.com/user-attachments/assets/5ea0029d-4e9a-4ce0-bcf4-dbd6757f6363" />
+</p>
 
 ### GET
 Pour les routes de *Users* les méthodes *GET* sont en 2 parties différents :
