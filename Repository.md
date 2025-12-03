@@ -61,3 +61,34 @@ Retourne une **PasswordException()** si la réponse est invalide avec un message
 - `rejectUser(UserId)`* : Refuse la demande d'ami de l'utilisateur donné.
 
 \* : Lance une **LoggedOutException()** si l'utilisateur n'est pas connecté.
+
+# message_repositry
+
+> Pour éviter la confusion les salles synchronisés sont appelés synchros dans la partie suivante
+
+Le repository suivant répond aux [messages](https://github.com/cp-23fam/peer_to_sync/wiki/Messages), il va communiquer avec l'*API* pour mener a bien les salles synchronisés. 
+
+Les types de données `T` et `U` désignes un type générique. Ce qui concrètement dans la synchro désigne : 
+- `T` : Le type d'objets à stocker
+- `U` : Le type de status à stocker
+
+## Méthodes autres
+
+- `createSyncedRoom<T, U>(List<UserId>, U)`* : Crée une nouvelle synchro
+- `fetchSyncedRoom<T, U>(SyncedRoomId)`* : Récupère les informations de la synchro (sans prévenir le serveur)
+- `_checkToken()`* : Raccourci pour vérifier si l'utilisateur est connecté ou non
+
+## Messages
+
+- `sendNotified(SyncedRoomId)`* : Informe le serveur que le client à pris les modifications en compte
+- `startMe(SyncedRoomId)`* : Démarre la synchro et informe tous les utilisateurs
+- `sendThis<T>(SyncedRoomId, T)`* : Ajoute un objet dans la synchro
+- `removeAt<T>(...)`* : Supprime un objet à l'index précisé  
+L'action peut être refusée si l'objet de validation n'est pas le même chez le client et le serveur
+- `newStatus<U>(SyncedRoomId, U)`* : Change le status de la synchro avec celui envoyé
+- `notifyOthers(SyncedRoomId)`* : Envoi une demande à tous les clients de se mettre à jour
+- `overrideNow<T, U>(SyncedRoomId)`* : Récupère l'état distant de la synchro et informe le serveur que le client est à jour
+- `getChanges<T, U>(SyncedRoom<T, U>)`* : Demande au serveur de donner les différences entre l'état envoyé et celui du serveur  
+Les données envoyés ne sont pas formatés.
+
+\* : Lance une **LoggedOutException()** si l'utilisateur n'est pas connecté.
