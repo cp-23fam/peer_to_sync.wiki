@@ -81,6 +81,36 @@ mail, cela simplifie le travail à faire côté client.
 - `/friends/{id}/accept` : Accepte une demande d'ami.
 - `/friends/{id}/reject` : Refuse une demande d'ami.
 
+## Synced rooms
+
+<p align=center>
+    <img width=1000 alt="image" src="https://github.com/user-attachments/assets/9be03d19-442a-4c78-87b1-37536fb8874a" />
+</p>
+
+Les routes suivantes de l'API servent à la mise en place des [messages](https://github.com/cp-23fam/peer_to_sync/wiki/Messages).
+
+> Pour différencier les salles d'attentes et les salles en jeu synchronisés, le terme "synchro" sera utilisé
+
+### GET
+- `/{id}` : Permet d'obtenir l'état actuel de la salle
+
+### POST
+- `/` : Crée une nouvelle salle synchronisée
+
+#### Actions dans une salle
+- `/{id}/notify` : Demande a tous les utilisateurs de s'actualiser.
+- `/{id}/add` : Ajoute un objet dans la syncro
+- `/{id}/remove/{index}` : Enlève un objet de la syncho a l'index précisé  
+Demande aussi la valeur de l'objet au cas ou l'état du serveur change durant la demande
+- `/{id}/status` : Change le status du serveur
+
+### PATCH
+- `{id}/start` : Change le status de la synchro pour indiquer qu'elle a démarré
+- `{id}/notified` : Dit au serveur que le client actuel est notifié
+
+### PUT
+- `{id}/changes` : Demande au serveur uniquement les champs qui sont différents entre l'état local et distant
+
 # Status
 Les status de retour respectent au plus les usages prévus et documentés sur la page [wikipedia](https://fr.wikipedia.org/wiki/Liste_des_codes_HTTP).
 
