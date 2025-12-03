@@ -64,6 +64,9 @@ Ce thème est optimisé pour :
 * réduire la fatigue visuelle,
 * mettre en avant les contenus via les surfaces plus claires,
 * conserver un haut contraste.
+<p align='center'>
+<img width="400" alt="Capture d’écran 2025-12-03 162924" src="https://github.com/user-attachments/assets/b3d8436d-d3cb-491d-94e1-e6bda3842e05" />
+
 ### Thème clair
 Designed pour offrir un contraste lisible et simple :
 ```
@@ -76,6 +79,9 @@ colorScheme: const ColorScheme.light(
 ```
 
 Ce thème adopte un style plus épuré et standard, en complément du thème sombre initial.
+<p align='center'>
+<img width="400" alt="Capture d’écran 2025-12-03 162857" src="https://github.com/user-attachments/assets/b91b08b2-0936-467e-a9d9-ce2b6d7a9651" />
+
 # <a name="roomCard"></a> Amélioration des RoomCard
 # <a name="amis"></a> Amis
 # <a name="visibility"></a> Visibilisée des salles
