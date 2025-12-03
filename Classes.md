@@ -8,8 +8,8 @@ classDiagram
     Room -- RoomStatus
     Room -- RoomType
     Room -- RoomVisibility
-    Room -- SyncedRoom
-    SyncedRoom -- User
+    Room -- SyncedRoom~T, U~
+    SyncedRoom~T, U~ -- User
 
     class User {
         UserId user
