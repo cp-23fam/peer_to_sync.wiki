@@ -11,6 +11,7 @@ L’application supporte désormais un thème dynamique permettant de basculer e
 ## ToggleSwitch
 Le changement de thème est géré depuis la page UserSettings, grâce au widget ToggleSwitch.
 Il propose 3 choix :
+<p align='center'>
 <img width="491" height="75" alt="Capture d’écran 2025-12-03 162222" src="https://github.com/user-attachments/assets/ccf9385a-aa16-44b8-95fd-d14d2f95bd18" />
 
 L’état sélectionné déclenche l’une des fonctions suivantes :
