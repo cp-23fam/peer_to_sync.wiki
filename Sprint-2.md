@@ -81,7 +81,39 @@ Ce thème adopte un style plus épuré et standard, en complément du thème som
 <img width="400" alt="Capture d’écran 2025-12-03 162857" src="https://github.com/user-attachments/assets/b91b08b2-0936-467e-a9d9-ce2b6d7a9651" />
 
 # <a name="roomCard"></a> Amélioration des RoomCard
+La RoomCard manquait cruellement de compréhension, elle a donc été redesigné afin de pouvoir rapidement accéder à :
+* le nom
+* le nom du host
+* le nombre de personne présente
+* le type
+* le statuts
+* la visibilité
+
+Les quartes derniers points sont représenté par des icônes afin de faciliter la lisibilité de la Card et la vitesse de compréhension de l'utilisateur.
+<p align='center'>
+<img width="475" height="157" alt="Capture d’écran 2025-12-05 113820" src="https://github.com/user-attachments/assets/c12c8d76-3287-4f99-aae8-929774098066" />
+
+
 # <a name="amis"></a> Amis
+Le menu des amis est disponible depuis la page de paramètres de l'utilisateur.
+Si un utilisateur souhaite ajouter un autre utilisateur en amis afin de pouvoir créer et rejoindre des Rooms sans avoir besoin de rentrer de mot de passe ou que d'autres utilisateur entre dans leur Room, il peut aller sur sa page de paramètre et cliquer sur le bouton "Amis" ce qui va le rediriger var le menu des amis.
+
+https://github.com/user-attachments/assets/366030c0-5555-40b5-ad4e-e8411bef6dee
+
+## NavBar
+L'utilisateur peut accéder aux différentes page du menu grâce à une barre de navigation présente sur le haut de chaque page. Si il désire ajouter un autre utilisateur en ami,  il peut se rendre sur la page de la [Liste des utilisateurs](#usesrList), mais si l'autre utilisateur lui à déjà envoyé une demande, il peut se rendre sur la page [Liste des demandes d'amis](#demande) afin d'accepter sa demande. Une fois la demande envoyé et accepter, il pourra voir son nouvel ami apparaître dans la page [Liste des amis](#friends).
+<p align='center'>
+<img width="501" height="174" alt="Capture d’écran 2025-12-05 115839" src="https://github.com/user-attachments/assets/7af243ad-80af-4b09-99e1-44f6c95e2b76" />
+
+## <a name="usesrList"></a> Liste des utilisateurs
+Ici, l'utilisateur peut voir afficher la liste complète des utilisateur de l'application
+
+## <a name="demande"></a> Liste des demandes d'amis
+
+## <a name="friends"></a> Liste des amis
+
+
+
 # <a name="visibility"></a> Visibilisée des salles
 
 
