@@ -45,7 +45,6 @@ return AdaptiveTheme(
 Cela permet :
 * de mémoriser le choix de l’utilisateur après redémarrage,
 * de changer instantanément les couleurs dans toute l’UI,
-* d’utiliser Material You tout en conservant un thème personnalisé.
 ## Light / Dark ThemeData
 Le fichier theme.dart définit deux ThemeData complets.
 ### Thème sombre
