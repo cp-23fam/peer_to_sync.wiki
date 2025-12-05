@@ -63,7 +63,6 @@ colorScheme: const ColorScheme.dark(
 Ce thème est optimisé pour :
 * réduire la fatigue visuelle,
 * mettre en avant les contenus via les surfaces plus claires,
-* conserver un haut contraste.
 <p align='center'>
 <img width="400" alt="Capture d’écran 2025-12-03 162924" src="https://github.com/user-attachments/assets/b3d8436d-d3cb-491d-94e1-e6bda3842e05" />
 
