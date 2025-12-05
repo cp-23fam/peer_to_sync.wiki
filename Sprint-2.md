@@ -106,13 +106,21 @@ L'utilisateur peut accéder aux différentes page du menu grâce à une barre de
 <img width="501" height="174" alt="Capture d’écran 2025-12-05 115839" src="https://github.com/user-attachments/assets/7af243ad-80af-4b09-99e1-44f6c95e2b76" />
 
 ## <a name="usesrList"></a> Liste des utilisateurs
-Ici, l'utilisateur peut voir afficher la liste complète des utilisateur de l'application
+Ici, l'utilisateur peut voir afficher la liste complète des utilisateur de l'application sauf lui-même et ses amis. Il peut rechercher un utilisateur avec son nom et à la possibilité de lui envoyer une demande d'ami. Une fois que l'utilisateur qui à reçu la demande la accepté, il va disparaître de la liste des utilisateur et va venir s'afficher sur la page [Liste des amis](#friends).
+
+https://github.com/user-attachments/assets/3a7737d6-3979-4815-87b6-9c2e348e4b0e
 
 ## <a name="demande"></a> Liste des demandes d'amis
+C'est sur cette page que notre utilisateur va recevoir les demandes d'ami que les autres utilisateurs lui on faite. C'est donc ici qu'il va reçevoir la demande de l'utilisateur qu'il veut ajouter en ami lui à faite. Il peut choisir de l'accepter ou de la décliner. 
+Si il l'accepte, la demande va disparaître et l'utilisateur va venir s'afficher sur la page [Liste des amis](#friends). 
+Si il décline, la demande va disparaître et il ne sera pas ami avec l'utilisateur, il va donc réapparaître sur la page de la [Liste des utilisateurs](#usesrList) et pourra à nouveau recevoir une demande d'ami.
+
+https://github.com/user-attachments/assets/05579c27-cab5-4d60-b692-79f5f6efe32b
 
 ## <a name="friends"></a> Liste des amis
+La liste de tout les ami de l'utilisateur apparaît sur cette page, mais elle est actuellement vide car notre utilisateur n'a pas encore d'ami. Une fois la demande envoyé et acceptée, c'est sur cette liste qu'il pourra voir son nouvel ami. Mais si il désire rompre son amitié avec cette utilisateur, il peut également le faire, il va donc réapparaître sur la page de la [Liste des utilisateurs](#usesrList) et pourra à nouveau recevoir une demande d'ami.
 
-
+https://github.com/user-attachments/assets/6a177e7c-2e61-4567-8b72-7af981a34797
 
 # <a name="visibility"></a> Visibilisée des salles
 
