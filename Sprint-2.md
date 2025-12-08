@@ -6,7 +6,7 @@
 * [Visibilisée des salles](#visibility)
 * [Photos de profile](#PP)
 # <a name="figma"></a> Figma
-Le design du deuxième Sprint du projet vient d'un Figma que vous pourrez retrouver en cliquant [ici](https://www.figma.com/design/WamS7WH3CCBLeYiXIYLM4W/Peer-to-Sync?node-id=0-1&t=l77K94N9Ot2k3NOb-1). La navigation du Figma est également fonctionnelle.
+Le design du deuxième Sprint du projet vient d'un Figma que vous pourrez retrouver en cliquant [ici](https://www.figma.com/design/WamS7WH3CCBLeYiXIYLM4W/Peer-to-Sync?node-id=100-221&p=f&t=hlyXN8ZAoV0R2iq1-0). La navigation du Figma est également fonctionnelle.
 # <a name="theme"></a> Thème clair/sombre
 L’application supporte désormais un thème dynamique permettant de basculer entre les modes clair, sombre ou système. Cette fonctionnalité améliore l’accessibilité, le confort visuel et la modernité de l’interface.
 ## ToggleSwitch
