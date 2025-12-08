@@ -42,29 +42,50 @@ La deuxième itération rajoute des éléments de qualité de vie pour l'applica
 
 Le travail à réaliser est le suivant :
 ### Paramètres
-- [ ] Changer son nom d'affichage
+- [X] Changer son nom d'affichage
 - [ ] Changer son adresse mail
-- [ ] Changer son mot de passe
-- [ ] Changer sa photo de profil
+- [X] Changer son mot de passe
+- [X] Changer sa photo de profil
 - [ ] Importer une photo de profil depuis la galerie
-- [ ] Prendre une photo depuis l'appareil
-- [ ] Afficher sa photo dans toutes les pages ou l'utilisateur apparait
-- [ ] Changer le thème (jour / nuit)
-- [ ] Thème selon les paramètres système
+- [X] Prendre une photo depuis l'appareil
+- [X] Afficher sa photo dans toutes les pages ou l'utilisateur apparait
+- [X] Changer le thème (jour / nuit)
+- [X] Thème selon les paramètres système
 
 ### Amis
-- [ ] Visualiser ses amis
-- [ ] Ajouter des amis par mail
-- [ ] Supprimer des amis
-- [ ] Voir ses demandes en cours
-- [ ] Accepter / refuser les demandes
-- [ ] Créer une salle réservée aux amis
-- [ ] Visualiser les salles réservés aux amis
-- [ ] Créer une salle privée
-- [ ] Rejoindre une salle privée
+- [X] Visualiser ses amis
+- [X] Ajouter des amis par mail
+- [X] Supprimer des amis
+- [X] Voir ses demandes en cours
+- [X] Accepter / refuser les demandes
+- [X] Créer une salle réservée aux amis
+- [X] Visualiser les salles réservés aux amis
+- [X] Créer une salle privée
+- [X] Rejoindre une salle privée
 
 ### Suite
 La partie backend est moins lourde pour ce sprint. Une fois le tout fini, de l'avance sur les différents messages et comment les intégrer sera faite.
 
+> Un grand avancement a pu être fait pour les messages (repo + api déjà prets).  
+> L'importation de la photo depuis la galerie du téléphone (autre que web) n'a pas pu être testé
+
 > Date de début : 26.11.2025  
 > Date de fin : 5.12.2025
+
+## Dernière itération
+La dernière itération se porte sur l'implémentation des messages qui ont étés prévus à l'itération précédente.
+
+Les objectifs de ce dernier Sprint sont les suivants : 
+
+### Le plus important
+- [ ] Création d'une salle chatroom (collaboration)
+- [ ] Adaptation du jeu crée aux portes ouvertes avec les messages
+- [ ] Les salles crées sont automatiquement supprimées au bout de 30 jours d'inactivité
+
+### À réaliser selon le temps restant
+- [ ] Les nouveaux types de salles sont automatiquement ajoutés aux choix (lors de la création)
+- [ ] Visualiser les salles en cours de l'utilisateur
+- [ ] l'hôte d'une salle peut supprimer une salle en cours
+
+> Date de début : 08.12.2025  
+> Date de fin : 17.12.2025
