@@ -4,6 +4,7 @@
 * [Amélioration des RoomCard](#roomCard)
 * [Amis](#amis)
 * [Visibilisée des salles](#visibility)
+* [Photos de profile](#PP)
 # <a name="figma"></a> Figma
 Le design du deuxième Sprint du projet vient d'un Figma que vous pourrez retrouver en cliquant [ici](https://www.figma.com/design/WamS7WH3CCBLeYiXIYLM4W/Peer-to-Sync?node-id=0-1&t=l77K94N9Ot2k3NOb-1). La navigation du Figma est également fonctionnelle.
 # <a name="theme"></a> Thème clair/sombre
@@ -122,13 +123,78 @@ La liste de tout les ami de l'utilisateur apparaît sur cette page, mais elle es
 
 https://github.com/user-attachments/assets/6a177e7c-2e61-4567-8b72-7af981a34797
 
-# <a name="visibility"></a> Visibilisée des salles
+# <a name="visibility"></a> Visibilité des salles
+La visibilité des salles peut être de trois types :
+* public
+* friends
+* private
 
+<p align='center'>
+<img width="500" height="694" alt="Capture d’écran 2025-12-08 132951" src="https://github.com/user-attachments/assets/1c871927-7de1-4c2c-9124-34ee863034e0" />
 
+<p align='left'>
+<img width="48" height="49" alt="Capture d’écran 2025-12-08 132951 - Copie (2)" src="https://github.com/user-attachments/assets/d0d7e3d7-b06d-4d37-8059-4aa9efb1b92b" />
 
+Si notre utilisateur souhaite créer une salle pour que tous le monde puisse le rejoindre, il doit créer une salle _**public**_.
 
+<img width="46" height="47" alt="Capture d’écran 2025-12-08 132951" src="https://github.com/user-attachments/assets/37907a99-227c-45f3-ad63-d390c9474dd4" />
 
+Si au contraire, il ne souhaite pas que n'importe qui puisse y rentrer, mais qu'il veut créer une salle avec des utilisateurs qu'il n'aimerais pas spécialement ajouter en amis ou alors qu'il voudrait rapidement créer un salle, il peut créer une salle _**private**_. Cette visibilité lui demandera de rentrer un mot de passe à la création de la salle et obligera tous les utilisateurs voulant rentrer a entrer le bon mot de passe. Le mot de passe est affiché pour tous les joueurs présents dans la room.
 
+<img width="48" height="49" alt="Capture d’écran 2025-12-08 132951 - Copie" src="https://github.com/user-attachments/assets/13260f41-f18f-45dc-836a-613eb21ccff3" />
+
+Et si pour finir, il aimerait créer une salle uniquement disponible pour ses amis, il peut créer une salle _**friends**_ qui va lui permettre de créer une salle qui ne s'affichera que sur la liste de ses amis. Une salle _**friends**_ que l'un de vos amis à créer sera toujours présent tous en haut de votre liste de salles. Il n'y a bien sûr pas besoin de mot de passe pour y entrer.
+
+https://github.com/user-attachments/assets/00e32145-2e5e-4729-8399-9ee17dec2e69
+
+https://github.com/user-attachments/assets/808d7196-69e5-46ea-b7d2-c2e36f1865f4
+
+# <a name="PP"></a> Photos de profile
+Si d'un coup, l'envie venait à notre utilisateur de changer de photo de profile, il peut le faire grâce à l'option de modification des photos de profile dans la page des paramètres de l'utilisateur. Si l'utilisateur appuis sur le bouton, il sera redirigé sur sa galerie où il pourra choisir une photo à définir en photo de profile avec l'aide du package _image_picker_. Voici comment faire pour l'utiliser :
+
+```
+final _picker = ImagePicker();
+
+  pickImage(WidgetRef ref) async {
+    final pickedFile = await _picker.pickImage(source: ImageSource.gallery);
+    if (pickedFile != null) {
+      ref.read(userRepositoryProvider).updateProfilePicture(pickedFile);
+      setState(() {});
+    }
+  }
+```
+
+```
+Stack(
+  children: [
+    ProfilePicture(user!.imageUrl),
+    Padding(
+      padding: const EdgeInsets.only(top: 110, left: 110),
+      child: GestureDetector(
+        onTap: () {
+          pickImage(ref);
+        },
+        child: Container(
+          padding: const EdgeInsets.all(Sizes.p12),
+          decoration: BoxDecoration(
+            color: colors.green,
+            borderRadius: const BorderRadius.all(
+              Radius.circular(100),
+            ),
+          ),
+          child: Icon(
+            Icons.edit,
+            size: Sizes.p32,
+            color: colors.onSurface,
+          ),
+        ),
+      ),
+    ),
+  ],
+),
+```
+<p align='center'>
+<img width="218" height="262" alt="Capture d’écran 2025-12-08 140323" src="https://github.com/user-attachments/assets/68ef6f34-0ca1-4fcf-b606-5658f3deb5f1" />
 
 
 
