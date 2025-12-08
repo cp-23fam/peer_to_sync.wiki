@@ -125,9 +125,9 @@ https://github.com/user-attachments/assets/6a177e7c-2e61-4567-8b72-7af981a34797
 
 # <a name="visibility"></a> Visibilité des salles
 La visibilité des salles peut être de trois types :
-* public
-* friends
-* private
+* `public`
+* `friends`
+* `private`
 
 <p align='center'>
 <img width="500" height="694" alt="Capture d’écran 2025-12-08 132951" src="https://github.com/user-attachments/assets/1c871927-7de1-4c2c-9124-34ee863034e0" />
@@ -135,15 +135,15 @@ La visibilité des salles peut être de trois types :
 <p align='left'>
 <img width="48" height="49" alt="Capture d’écran 2025-12-08 132951 - Copie (2)" src="https://github.com/user-attachments/assets/d0d7e3d7-b06d-4d37-8059-4aa9efb1b92b" />
 
-Si notre utilisateur souhaite créer une salle pour que tous le monde puisse le rejoindre, il doit créer une salle _**public**_.
+Si notre utilisateur souhaite créer une salle pour que tous le monde puisse le rejoindre, il doit créer une salle `public`.
 
 <img width="46" height="47" alt="Capture d’écran 2025-12-08 132951" src="https://github.com/user-attachments/assets/37907a99-227c-45f3-ad63-d390c9474dd4" />
 
-Si au contraire, il ne souhaite pas que n'importe qui puisse y rentrer, mais qu'il veut créer une salle avec des utilisateurs qu'il n'aimerais pas spécialement ajouter en amis ou alors qu'il voudrait rapidement créer un salle, il peut créer une salle _**private**_. Cette visibilité lui demandera de rentrer un mot de passe à la création de la salle et obligera tous les utilisateurs voulant rentrer a entrer le bon mot de passe. Le mot de passe est affiché pour tous les joueurs présents dans la room.
+Si au contraire, il ne souhaite pas que n'importe qui puisse y rentrer, mais qu'il veut créer une salle avec des utilisateurs qu'il n'aimerais pas spécialement ajouter en amis ou alors qu'il voudrait rapidement créer un salle, il peut créer une salle `private`. Cette visibilité lui demandera de rentrer un mot de passe à la création de la salle et obligera tous les utilisateurs voulant rentrer a entrer le bon mot de passe. Le mot de passe est affiché pour tous les joueurs présents dans la room.
 
 <img width="48" height="49" alt="Capture d’écran 2025-12-08 132951 - Copie" src="https://github.com/user-attachments/assets/13260f41-f18f-45dc-836a-613eb21ccff3" />
 
-Et si pour finir, il aimerait créer une salle uniquement disponible pour ses amis, il peut créer une salle _**friends**_ qui va lui permettre de créer une salle qui ne s'affichera que sur la liste de ses amis. Une salle _**friends**_ que l'un de vos amis à créer sera toujours présent tous en haut de votre liste de salles. Il n'y a bien sûr pas besoin de mot de passe pour y entrer.
+Et si pour finir, il aimerait créer une salle uniquement disponible pour ses amis, il peut créer une salle `friends` qui va lui permettre de créer une salle qui ne s'affichera que sur la liste de ses amis. Une salle `friends` que l'un de vos amis à créer sera toujours présent tous en haut de votre liste de salles. Il n'y a bien sûr pas besoin de mot de passe pour y entrer.
 
 https://github.com/user-attachments/assets/00e32145-2e5e-4729-8399-9ee17dec2e69
 
