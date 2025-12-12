@@ -3,6 +3,11 @@ Les classes métiers utilisés sont similaires à celles crées pour le projet P
 La *redirectionId* est la destination vers laquelle rediriger l'utilisateur une fois que le créateur lance
 
 ```mermaid
+---
+  config:
+    class:
+      hideEmptyMembersBox: true
+---
 classDiagram
     Room -- User
     Room -- RoomStatus
@@ -10,6 +15,9 @@ classDiagram
     Room -- RoomVisibility
     Room -- SyncedRoom~T, U~
     SyncedRoom~T, U~ -- User
+    SyncedRoom -- UserInfos
+    Room .. SyncedType
+    SyncedType .. SyncedRoom
 
     class User {
         UserId user
@@ -39,16 +47,32 @@ classDiagram
         Room fromMap(Map map)
     }
 
-    class SyncedRoom~T, U~ {
+    class SyncedRoom~O, S~ {
         SyncedRoomId id
         bool started
+        String name
         List~UserId~ users
-        List~T~ objects
-        U status
+        List~O~ objects
+        S status
         List~UserId~ userNotifyList
+        int expirationTimestamp
+        Widget widget
 
         Map toMap()
         SyncedRoom fromMap(Map map)
+    }
+
+    class UserInfos {
+        String uid
+        String username
+        String imageUrl
+    }
+
+    class SyncedType {
+        static widgets
+
+        static Widget getSyncedWidget(RoomType type, SyncedRoomId id)
+        static RoomType getTypeFromWidget(Widget widget)
     }
 
     class RoomStatus {
