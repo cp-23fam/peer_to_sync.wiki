@@ -20,4 +20,4 @@ Les erreurs relevées dans l'application, font planter le tout s'ils ne sont pas
 ## [Messages](https://github.com/cp-23fam/peer_to_sync/wiki/Messages)
 Les *messages* sont ce qui permet d'avoir un même résultat pour tous les utilisateurs. C'est une partie un peu plus externe du projet qui permet à n'importe quel utilisateur si il connait la programmation de développer ce qu'il veut et en avoir une version multijoueur + synchronisée.
 
-Pour créer un de ces outil, un [manuel d'utilisation](#) est disponible.
+Pour créer un de ces outil, un [manuel d'utilisation](https://github.com/cp-23fam/peer_to_sync/wiki/Cr%C3%A9er-une-activit%C3%A9) est disponible.
