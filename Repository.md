@@ -74,19 +74,21 @@ Les types de données `T` et `U` désignes un type générique. Ce qui concrète
 
 ## Méthodes autres
 
-- `createSyncedRoom<T, U>(List<UserId>, U)`* : Crée une nouvelle synchro
-- `fetchSyncedRoom<T, U>(SyncedRoomId)`* : Récupère les informations de la synchro (sans prévenir le serveur)
+- `createSyncedRoom<O, S>(...)`* : Crée une nouvelle synchro
+- `fetchSyncedRoom<O, S>(SyncedRoomId)`* : Récupère les informations de la synchro (sans prévenir le serveur)
 - `_checkToken()`* : Raccourci pour vérifier si l'utilisateur est connecté ou non
 
 ## Messages
 
-- `sendNotified(SyncedRoomId)`* : Informe le serveur que le client à pris les modifications en compte
-- `startMe(SyncedRoomId)`* : Démarre la synchro et informe tous les utilisateurs
+- `sendNotified(SyncedRoomId)`* : Informe le serveur que le client à pris connaissance les modifications.
+- `startMe(SyncedRoomId)`* : Démarre la synchro et informe tous les utilisateurs.
 - `sendThis<T>(SyncedRoomId, T)`* : Ajoute un objet dans la synchro
-- `removeAt<T>(...)`* : Supprime un objet à l'index précisé  
-L'action peut être refusée si l'objet de validation n'est pas le même chez le client et le serveur
+- `editAt<T>(...)`* : Modifie l'objet à l'index précisé
+> L'action peut être refusée si la taille de la liste d'objet est différente chez le client et le serveur
+- `removeAt<T>(...)`* : Supprime un objet à l'index précisé
+> L'action peut être refusée si la taille de la liste d'objet est différente chez le client et le serveur
 - `newStatus<U>(SyncedRoomId, U)`* : Change le status de la synchro avec celui envoyé
-- `notifyOthers(SyncedRoomId)`* : Envoi une demande à tous les clients de se mettre à jour
+- `notifyOthers(SyncedRoomId)`* : Envoie une demande à tous les clients de se mettre à jour
 - `overrideNow<T, U>(SyncedRoomId)`* : Récupère l'état distant de la synchro et informe le serveur que le client est à jour
 - `getChanges<T, U>(SyncedRoom<T, U>)`* : Demande au serveur de donner les différences entre l'état envoyé et celui du serveur  
 Les données envoyés ne sont pas formatés.
