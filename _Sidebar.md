@@ -13,3 +13,4 @@
 - [API](https://github.com/cp-23fam/peer_to_sync/wiki/API)
 - [Repository](https://github.com/cp-23fam/peer_to_sync/wiki/Repository)
 - [Messages](https://github.com/cp-23fam/peer_to_sync/wiki/Messages)
+- [Créer une activité](https://github.com/cp-23fam/peer_to_sync/wiki/Cr%C3%A9er-une-activit%C3%A9)
