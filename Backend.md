@@ -21,3 +21,5 @@ Les erreurs relevées dans l'application, font planter le tout s'ils ne sont pas
 Les *messages* sont ce qui permet d'avoir un même résultat pour tous les utilisateurs. C'est une partie un peu plus externe du projet qui permet à n'importe quel utilisateur s'il connaît la programmation de développer ce qu'il veut et en avoir une version multijoueur et synchronisée.
 
 Pour créer un de ces outil, un [manuel d'utilisation](https://github.com/cp-23fam/peer_to_sync/wiki/Cr%C3%A9er-une-activit%C3%A9) est disponible.
+
+> Les informations disponibles dans les salles synchronisés sont totalement indépendantes des salles classiques. Ce qui permettrait en théorie de supprimer la salle crée une fois l'activité démarrée.
