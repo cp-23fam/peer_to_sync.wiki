@@ -87,7 +87,7 @@ Les types de données `O` et `S` désignes un type générique. Ce qui concrète
 > L'action peut être refusée si la taille de la liste d'objet est différente chez le client et le serveur.
 - `removeAt<T>(...)`* : Supprime un objet à l'index précisé.
 > L'action peut être refusée si la taille de la liste d'objet est différente chez le client et le serveur.
-- `newStatus<U>(SyncedRoomId, U)`* : Change le status de la synchro avec celui envoyé.
+- `newStatus<U>(SyncedRoomId, U)`* : Change le statut de la synchro avec celui envoyé.
 - `notifyOthers(SyncedRoomId)`* : Envoie une demande à tous les clients de se mettre à jour.
 - `overrideNow<T, U>(SyncedRoomId)`* : Récupère l'état distant de la synchro et informe le serveur que le client est à jour.
 - `getChanges<T, U>(SyncedRoom<T, U>)`* : Demande au serveur de donner les différences entre l'état envoyé et celui du serveur.  
