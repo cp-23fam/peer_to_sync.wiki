@@ -1,3 +1,4 @@
+# Flutter
 Les classes métiers utilisés sont similaires à celles crées pour le projet PO. Les utilisateurs ne gardent que les infos nécéssaires. Les salles doivent pour correctement diriger l'utilisateur avoir un *type* et une *redirectionId*
 
 La *redirectionId* est la destination vers laquelle rediriger l'utilisateur une fois que le créateur lance
@@ -13,8 +14,8 @@ classDiagram
     Room -- RoomStatus
     Room -- RoomType
     Room -- RoomVisibility
-    Room -- SyncedRoom~T, U~
-    SyncedRoom~T, U~ -- User
+    Room -- SyncedRoom~O, S~
+    SyncedRoom -- User
     SyncedRoom -- UserInfos
     Room .. SyncedType
     SyncedType .. SyncedRoom
@@ -87,10 +88,52 @@ classDiagram
         collab
     }
 
-    class RoomVisibility{
+    class RoomVisibility {
         <<enum>>
         public
         friends
         private
+    }
+```
+
+# API
+Pour les modèles disponibles dans l'API les schémas sont les suivants :
+```mermaid
+---
+  config:
+    class:
+      hideEmptyMembersBox: true
+---
+classDiagram
+    class RoomSchema {
+        name: String
+        hostId: String
+        users: [String]
+        status: String
+        maxPlayers: Number
+        type: String
+        visibility: String
+        password: String?
+        redirectionId: String?
+    }
+
+    class SyncedRoomSchema {
+        started: Boolean
+        name: String
+        users: [String]
+        objects: [Object]
+        status: Object
+        userNotifyList: [String]
+        expirationTimestamp: Number
+        type: String
+    }
+
+    class UserSchema {
+        email: String
+        username: String
+        password: String
+        imageUrl: String
+        friends: [String]
+        pending: [String]
     }
 ```
