@@ -100,7 +100,7 @@ mail, cela simplifie le travail à faire côté client.
 - `/{id}/add` : Ajoute un objet dans la syncro.
 - `/{id}/remove/{index}` : Enlève un objet de la syncho a l'index précisé.  
 Demande aussi la longueur des objets stockés au cas où l'état du serveur changerait durant la demande.
-- `/{id}/status` : Change le status du serveur.
+- `/{id}/status` : Change le statut du serveur.
 
 ### PATCH
 - `{id}/start` : Change le statut de la synchro pour indiquer qu'elle a démarré.
@@ -109,8 +109,8 @@ Demande aussi la longueur des objets stockés au cas où l'état du serveur chan
 ### PUT
 - `{id}/changes` : Demande au serveur uniquement les champs qui sont différents entre l'état local et distant.
 
-# Status
-Les status de retour respectent au plus les usages prévus et documentés sur la page [Wikipedia](https://fr.wikipedia.org/wiki/Liste_des_codes_HTTP).
+# Statut
+Les statuts de retour respectent au plus les usages prévus et documentés sur la page [Wikipedia](https://fr.wikipedia.org/wiki/Liste_des_codes_HTTP).
 
 ## Erreur
 Si une action ne s'exécute pas correctement, une valeur en *JSON* avec un simple champ *message* est retourné avec le message d'erreur prévu.
