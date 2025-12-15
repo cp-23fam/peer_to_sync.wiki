@@ -24,5 +24,7 @@ Pour ajouter une nouvelle activité, les étapes à suivre sont les suivantes :
 6. Ajouter Les méthodes `toMap` de toutes vos classes qui vont être sauvegardés sur le serveur dans `packages/messages/lib/src/domain/json_storable.dart`
 
 # Contraintes
-- Les informations des utilisateurs doivent être accédés depuis les méthodes `getCurrentUser()` et `getUser()`.  
+- Les informations des utilisateurs doivent être accédés depuis les méthodes `getCurrentUser()`* et `getUser()`*.  
 Les informations ne représentent que l'`id` de l'utilisateur son nom d'affichage et sa photo de profil.
+
+\* : Les méthodes sont asynchrones
