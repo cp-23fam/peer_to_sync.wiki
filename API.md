@@ -97,6 +97,7 @@ mail. Cela simplifie le travail à faire côté client.
 > Pour éviter la confusion les salles synchronisées sont appelées "synchros" dans la partie suivante.
 
 ### GET
+- `/` : Permet d'obtenir les synchros de l'utilisateur actuel.
 - `/{id}` : Permet d'obtenir l'état actuel de la salle. (selon son identifiant)
 
 ### POST
