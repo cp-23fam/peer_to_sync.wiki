@@ -101,6 +101,8 @@ mail. Cela simplifie le travail à faire côté client.
 
 ### POST
 - `/` : Crée une nouvelle salle synchronisée.
+- `/clean` : Supprime toutes les salles expirées.
+- `/renew` : Définit l'expiration de la salle à 30 jours dans le futur.
 
 #### Actions dans une salle
 - `/{id}/notify` : Ajoute tous les utilisateurs dans la liste des utilisateur à mettre à jour.
