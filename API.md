@@ -112,7 +112,7 @@ mail. Cela simplifie le travail à faire côté client.
 \* : Demande aussi la longueur des objets stockés au cas où l'état du serveur changerait durant la demande. Si la longueur n'est pas la bonne, la demande est refusée.
 
 ### PATCH
-- `{id}/start` : Change le statut de la synchro pour indiquer qu'elle a démarré.
+- `{id}/start` : Change le statut de la synchro pour indiquer qu'elle a démarré. Demande à tous les utilisateurs de s'actualiser.
 - `{id}/notified` : Dit au serveur que l'utilisateur actuel est notifié.
 
 ### PUT
