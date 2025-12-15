@@ -23,7 +23,7 @@ Pour les requêtes API, des vérifications supplémentaires sont nécessaires po
 > Toutes les routes sur swagger avec un cadenas à droite, demandent d'être authentifié pour les utiliser
 
 ## Modèles
-Pour travailler plus facilement, Mongoose propose de créer des modèles de données. Les modèles créés pour l'API sont disponibles [ici](#).
+Pour travailler plus facilement, Mongoose propose de créer des modèles de données. Les modèles créés pour l'API sont disponibles [ici](https://github.com/cp-23fam/peer_to_sync/wiki/Classes#api).
 
 ## Rooms
 <p align=center>
