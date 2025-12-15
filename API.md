@@ -2,14 +2,14 @@ Pour gérer les requêtes de l'utilisateur, l'API a été créée en *Javascript
 - Express : Permet de définir simplement les différentes routes de l'application
 - Body-parser : Vérifie simplement et valide les données reçues.
 - Mongoose : Communique avec la base de données.
-- Swagger-autogen : Crée automatiquement le fichier pour afficher la documentation *Swagger*
+- Swagger-autogen : Crée automatiquement le fichier pour afficher la documentation *Swagger*.
 
 # Swagger
 Swagger est un outil de documentation prévu spécialement pour les APIs. Il permet aussi de tester directement les routes mises en place, ce qui est un gain de temps lors du développement.
 
 Pour accéder au swagger de l'API, la route `/doc` est disponible.
 
-> Toutes les images pour représenter l'API sont des captures d'écran de la page de swagger générée
+> Toutes les images pour représenter les routes de l'API sont des captures d'écran de la page swagger.
 # Routes
 Les routes disponibles sur l'API sont divisées en plusieurs parties. Le tout est divisé selon le domaine auquel la partie est la plus appropriée.
 
@@ -33,7 +33,7 @@ Les différentes routes en bleu nommées *GET* permettent de récupérer une inf
 
 ### POST
 Les routes en vertes (*POST*) désignent une action qui va faire un changement dans la base.
-- `/` : Crée une nouvelle salle. La requête doit être accompagnée des informations de la salle qui va être créé.
+- `/` : Crée une nouvelle salle. La requête doit être accompagnée des informations de la salle qui va être créée.
 - `/{id}/join` : Permet à l'utilisateur de rejoindre la salle donnée
 - `/{id}/quit` : Permet de quitter la salle donnée  
 - `/{id}/kick/{uid}` : Le créateur de la salle peut enlever des joueurs en précisant leur identifiant. (*uid*)
@@ -53,7 +53,7 @@ La méthode *PUT* permet de mettre à jour une salle en changeant totalement les
 </p>
 
 ### GET
-Pour les routes de *Users* les méthodes *GET* sont en 2 parties différents :
+Pour les routes des utilisateurs les méthodes *GET* sont en 2 parties différents :
 
 #### Demande d'information
 - `/` : Permet de récupérer les données de l'utilisateur actuel
@@ -61,16 +61,16 @@ Pour les routes de *Users* les méthodes *GET* sont en 2 parties différents :
 - `/email/{email}` : Récupère les informations d'un utilisateur depuis son adresse mail.
 
 #### Formatage des données
-> Les données ne sont pas toujours stockés dans un format directement lisible par l'utilisateur. Par exemple : les amis d'un utilisateur sont stockés par leur identifiant ce qui ne permet pas d'avoir leurs informations.
+> Les données ne sont pas toujours stockées dans un format directement lisible par l'utilisateur. Par exemple : les amis d'un utilisateur sont stockés par leur identifiant ce qui ne permet pas d'avoir leurs informations.
 
 - `/friends/list` : Récupère tous les amis de l'utilisateur et retourne les informations importantes. (nom d'utilisateur, photo de profil, identifiant)
 - `/pending/list` : Récupère toutes les informations des demandes en cours de l'utilisateur.
 
-> Les routes de formatages retournent l'identifiant de l'utilisateur pour simplifier les actions qu'il peut faire sur ses amis
+> Les routes de formatages retournent l'identifiant de l'utilisateur pour simplifier les actions qu'il peut faire sur ses amis.
 
 ### POST
 - `/login` : Permet de demander la connexion avec l'adresse mail et le mot de passe  
-Peut retourner une erreur si l'adresse mail n'existe pas / le mot de passe est incorrect
+Peut retourner une erreur si l'adresse mail n'existe pas ou que le mot de passe est incorrect
 - `/signup` : Crée un nouvel utilisateur avec les informations nécessaires. (adresse mail, nom d'utilisateur, mot de passe)
 
 > La gestion des amis demandes un identifiant d'utilisateur sauf la route `/friends/add`. Ce choix a été fait, car une demande se fait depuis une adresse
@@ -87,30 +87,30 @@ mail, cela simplifie le travail à faire côté client.
     <img width=1000 alt="image" src="https://github.com/user-attachments/assets/9be03d19-442a-4c78-87b1-37536fb8874a" />
 </p>
 
-> Pour différencier les salles d'attentes et les salles en jeu synchronisés, le terme "synchro" sera utilisé
+> Pour éviter la confusion les salles synchronisées sont appelées "synchros" dans la partie suivante.
 
 ### GET
-- `/{id}` : Permet d'obtenir l'état actuel de la salle
+- `/{id}` : Permet d'obtenir l'état actuel de la salle.
 
 ### POST
-- `/` : Crée une nouvelle salle synchronisée
+- `/` : Crée une nouvelle salle synchronisée.
 
 #### Actions dans une salle
 - `/{id}/notify` : Demande a tous les utilisateurs de s'actualiser.
-- `/{id}/add` : Ajoute un objet dans la syncro
-- `/{id}/remove/{index}` : Enlève un objet de la syncho a l'index précisé  
-Demande aussi la valeur de l'objet au cas ou l'état du serveur change durant la demande
-- `/{id}/status` : Change le status du serveur
+- `/{id}/add` : Ajoute un objet dans la syncro.
+- `/{id}/remove/{index}` : Enlève un objet de la syncho a l'index précisé.  
+Demande aussi la longueur des objets stockés au cas où l'état du serveur changerait durant la demande.
+- `/{id}/status` : Change le status du serveur.
 
 ### PATCH
-- `{id}/start` : Change le status de la synchro pour indiquer qu'elle a démarré
-- `{id}/notified` : Dit au serveur que le client actuel est notifié
+- `{id}/start` : Change le statut de la synchro pour indiquer qu'elle a démarré.
+- `{id}/notified` : Dit au serveur que le client actuel est notifié.
 
 ### PUT
-- `{id}/changes` : Demande au serveur uniquement les champs qui sont différents entre l'état local et distant
+- `{id}/changes` : Demande au serveur uniquement les champs qui sont différents entre l'état local et distant.
 
 # Status
-Les status de retour respectent au plus les usages prévus et documentés sur la page [wikipedia](https://fr.wikipedia.org/wiki/Liste_des_codes_HTTP).
+Les status de retour respectent au plus les usages prévus et documentés sur la page [Wikipedia](https://fr.wikipedia.org/wiki/Liste_des_codes_HTTP).
 
 ## Erreur
 Si une action ne s'exécute pas correctement, une valeur en *JSON* avec un simple champ *message* est retourné avec le message d'erreur prévu.
