@@ -32,7 +32,38 @@ Expanded(
   ),
 ),
 ```
-Le controller 
+Le controller`_controller` est un simple controller qui permet de stocker le champ texte et de pouvoir l'envoyer lors de l'appuis sur le bouton d'envoi d'un message. Lors de l'envoi d'un message, le bouton appel la méthode d'envoi d'un message du repository et créer un nouveau message en fonction des information de l'expéditeur, du texte écrit et du moment où il a été envoyé grâce au package `intl`.
+```
+IconButton(
+  icon: const Icon(Icons.send_rounded),
+  color: Colors.white,
+  iconSize: 26,
+  onPressed: () async {
+    final user = await getCurrrentUser(ref);
+    ref
+        .read(messageRepositoryProvider)
+        .sendThis(
+          widget.roomId,
+          Mail(
+            id: widget.roomId,
+            message: _controller.text,
+            userName: user.username,
+            userId: user.uid,
+            timestamp: DateFormat(
+              'HH:mm',
+            ).format(DateTime.now()),
+          ),
+        );
+    setState(() {});
+    _controller.text = '';
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      _scrollToBottom();
+    });
+  },
+);
+```
+<p>
+<img width="496" height="89" alt="Capture d’écran 2025-12-17 085935" src="https://github.com/user-attachments/assets/e9a80ce2-5fee-43a1-bd6c-592e72cb7dcb" />
 
 
 
